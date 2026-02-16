@@ -1,0 +1,42 @@
+[
+    {
+        "start": 0.0,
+        "end": 18.0,
+        "speaker": "SPEAKER_3"
+    },
+    {
+        "start": 18.0,
+        "end": 36.0,
+        "speaker": "SPEAKER_2"
+    },
+    {
+        "start": 36.0,
+        "end": 58.0,
+        "speaker": "SPEAKER_1"
+    },
+    {
+        "start": 58.0,
+        "end": 72.0,
+        "speaker": "SPEAKER_4"
+    },
+    {
+        "start": 72.0,
+        "end": 86.0,
+        "speaker": "SPEAKER_3"
+    },
+    {
+        "start": 86.0,
+        "end": 98.0,
+        "speaker": "SPEAKER_2"
+    },
+    {
+        "start": 98.0,
+        "end": 110.0,
+        "speaker": "SPEAKER_1"
+    },
+    {
+        "start": 110.0,
+        "end": 118.0,
+        "speaker": "SPEAKER_4"
+    }
+]

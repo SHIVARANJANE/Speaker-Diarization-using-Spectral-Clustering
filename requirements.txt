@@ -1,0 +1,6 @@
+pydub
+librosa
+numpy
+soundfile
+ffmpeg-python
+scikit-learn
